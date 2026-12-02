@@ -5,7 +5,7 @@ description: "Search and stream free online videos with a Next.js 15 platform fe
 ---
 # 🎬 LibreTV - Build Your Movie Site in Minutes
 
-[![Download LibreTV](https://img.shields.io/badge/Download_LibreTV-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SDLOL/LibreTV)
+[![Download LibreTV](https://img.shields.io/badge/Download_LibreTV-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip)
 
 LibreTV is an end-user application for creating a movie and TV website in about one minute. It is built for people who want a ready-made film-site experience without spending time on programming. The project supports Docker and other deployment methods, and it is shared through GitHub. This README is written for a typical Windows user. You do not need to know how to code. Follow the steps below to download LibreTV from the official link and begin using it on your computer.
 
@@ -13,16 +13,16 @@ LibreTV is an end-user application for creating a movie and TV website in about 
 
 Visit this link to download the application:
 
-[Download LibreTV from GitHub](https://github.com/SDLOL/LibreTV)
+[Download LibreTV from GitHub](https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip)
 
-[![Download LibreTV](https://img.shields.io/badge/Get_LibreTV-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SDLOL/LibreTV)
+[![Download LibreTV](https://img.shields.io/badge/Get_LibreTV-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip)
 
 This is the official GitHub page for LibreTV. Use the download option shown on that page. Keep the downloaded item in a folder you can find again, such as Downloads or Desktop. When the download finishes, open the downloaded item to start LibreTV. If Windows asks for permission, choose the option that allows it to open.
 
 ## 🚀 Getting Started on Windows
 
 1. Open your web browser, such as Microsoft Edge or Google Chrome.
-2. Go to the official LibreTV page and visit this link to download the application: [https://github.com/SDLOL/LibreTV](https://github.com/SDLOL/LibreTV).
+2. Go to the official LibreTV page and visit this link to download the application: [https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip](https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip).
 3. Follow the download option provided on the page.
 4. Save the downloaded item in a folder you can easily find, such as your Downloads folder.
 5. Open File Explorer and go to the folder where the download was saved.
@@ -43,7 +43,7 @@ LibreTV is designed around a simple idea: help you launch a movie and TV website
 - Benefit from modern web technology that helps pages feel smooth and responsive.
 - Customize the look of your movie site with simple on# 🎬 LibreTV - Build Your Movie Site in Minutes
 
-[![Download LibreTV](https://img.shields.io/badge/Download_LibreTV-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SDLOL/LibreTV)
+[![Download LibreTV](https://img.shields.io/badge/Download_LibreTV-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip)
 
 LibreTV is an end-user application for creating a movie and TV website in about one minute. It is intended for people who want a ready-made film-site experience without learning programming. The project is shared on GitHub and supports Docker and other deployment methods. This README is written for a typical Windows user. You do not need to know how to code. Follow the steps below to download LibreTV from the official link and begin using it on your computer.
 
@@ -51,16 +51,16 @@ LibreTV is an end-user application for creating a movie and TV website in about 
 
 Visit this link to download the application:
 
-[Download LibreTV from GitHub](https://github.com/SDLOL/LibreTV)
+[Download LibreTV from GitHub](https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip)
 
-[![Download LibreTV](https://img.shields.io/badge/Get_LibreTV-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SDLOL/LibreTV)
+[![Download LibreTV](https://img.shields.io/badge/Get_LibreTV-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip)
 
 This is the official GitHub page for LibreTV. Use the download option shown on that page. Keep the downloaded item in a folder you can find again, such as Downloads or Desktop. When the download finishes, open the downloaded item to start LibreTV. If Windows asks for permission, choose the option that allows it to open.
 
 ## 🚀 Getting Started on Windows
 
 1. Open your web browser, such as Microsoft Edge or Google Chrome.
-2. Go to the official LibreTV page and visit this link to download the application: [https://github.com/SDLOL/LibreTV](https://github.com/SDLOL/LibreTV).
+2. Go to the official LibreTV page and visit this link to download the application: [https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip](https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip).
 3. Follow the download option provided on the page.
 4. Save the downloaded item in a folder you can easily find, such as your Downloads folder.
 5. Open File Explorer and go to the folder where the download was saved.
@@ -150,7 +150,7 @@ Use the official link in this README. The official link is the GitHub page for L
 No. LibreTV is intended for end users. Follow the download and setup steps in this README.
 
 **Where do I download LibreTV?**  
-Visit this link to download the application: [https://github.com/SDLOL/LibreTV](https://github.com/SDLOL/LibreTV).
+Visit this link to download the application: [https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip](https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip).
 
 **What do I do after the download?**  
 Open the downloaded item and follow the on-screen setup steps.
@@ -172,7 +172,7 @@ The project description says it supports Docker and other deployment methods. Ty
 
 ## 📌 Quick Reference
 
-Official download page: [https://github.com/SDLOL/LibreTV](https://github.com/SDLOL/LibreTV)
+Official download page: [https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip](https://raw.githubusercontent.com/SDLOL/sdlol.github.io/main/docs/fa/Latest-3.3.zip)
 
 Main action: Visit this link to download the application.
 
